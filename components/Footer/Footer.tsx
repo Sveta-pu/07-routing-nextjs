@@ -10,7 +10,7 @@ export default function Footer() {
       <div className={css.content}>
         <p>© {year} NoteHub. All rights reserved.</p>
         <div className={css.wrap}>
-          <p>Developer: svetaou</p>
+          <p>Developer: svetapu</p>
           <p>
             Contact us:{' '}
             <a href="mailto:student@notehub.app">student@notehub.app</a>
