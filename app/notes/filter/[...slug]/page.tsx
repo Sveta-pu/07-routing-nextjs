@@ -7,12 +7,12 @@ import { fetchNotesByTag } from '@/lib/api';
 import FilteredNotes from './FilteredNotes.client';
 
 type Props = {
-  params: Promise<{ tag: string[] }>;
+  params: Promise<{ slug: string[] }>;
 };
 
 export default async function FilteredNotesPage({ params }: Props) {
-  const { tag } = await params;
-  const tagValue = tag?.[0] || 'all';
+  const { slug } = await params;
+  const tagValue = slug?.[0] || 'all';
 
   const queryClient = new QueryClient();
   await queryClient.prefetchQuery({
