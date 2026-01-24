@@ -15,7 +15,7 @@ type Props = {
   tag: string;
 };
 
-export default function FilteredNotes({ tag }: Props) {
+export default function Notes({ tag }: Props) {
   const [currentPage, setCurrentPage] = useState(1);
   const [rawSearch, setRawSearch] = useState('');
   const [debouncedSearch] = useDebounce(rawSearch, 300);

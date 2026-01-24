@@ -1,4 +1,4 @@
-import NotePreview from '@/components/NotePreview/NotePreview';
+import NotePreview from './NotePreview.client';
 
 type Props = {
   params: Promise<{ id: string }>;

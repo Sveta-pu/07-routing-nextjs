@@ -4,7 +4,7 @@ import {
   QueryClient,
 } from '@tanstack/react-query';
 import { fetchNotesByTag } from '@/lib/api';
-import FilteredNotes from './FilteredNotes.client';
+import Notes from './Notes.client';
 
 type Props = {
   params: Promise<{ slug: string[] }>;
@@ -22,7 +22,7 @@ export default async function FilteredNotesPage({ params }: Props) {
 
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
-      <FilteredNotes tag={tagValue} />
+      <Notes tag={tagValue} />
     </HydrationBoundary>
   );
 }
