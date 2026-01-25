@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
-import css from './Header.module.css';
-import { usePathname } from 'next/navigation';
+import Link from "next/link";
+import css from "./Header.module.css";
+import { usePathname } from "next/navigation";
 
 export default function Header() {
   const pathname = usePathname();
@@ -17,7 +17,7 @@ export default function Header() {
           <li>
             <Link
               className={
-                pathname === '/' ? `${css.active}` : `${css.none_active}`
+                pathname === "/" ? `${css.active}` : `${css.none_active}`
               }
               href="/"
             >
@@ -27,9 +27,9 @@ export default function Header() {
           <li>
             <Link
               className={
-                pathname === '/notes' ? `${css.active}` : `${css.none_active}`
+                pathname === "/notes" ? `${css.active}` : `${css.none_active}`
               }
-              href="/notes"
+              href="/notes/filter/all"
             >
               Notes
             </Link>
