@@ -27,7 +27,9 @@ export default function Header() {
           <li>
             <Link
               className={
-                pathname === "/notes" ? `${css.active}` : `${css.none_active}`
+                pathname.startsWith("/notes")
+                  ? `${css.active}`
+                  : `${css.none_active}`
               }
               href="/notes/filter/all"
             >
