@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
-import { useRouter } from 'next/navigation';
-import { useQuery } from '@tanstack/react-query';
-import { getSingleNote } from '@/lib/api';
-import Modal from '@/components/Modal/Modal';
-import css from './NotePreview.module.css';
+import { useRouter } from "next/navigation";
+import { useQuery } from "@tanstack/react-query";
+import { getSingleNote } from "@/lib/api";
+import Modal from "@/components/Modal/Modal";
+import css from "./NotePreview.module.css";
 
 type Props = { id: string };
 
@@ -16,8 +16,9 @@ export default function NotePreview({ id }: Props) {
     isLoading,
     error,
   } = useQuery({
-    queryKey: ['note', id],
+    queryKey: ["note", id],
     queryFn: () => getSingleNote(id),
+    refetchOnMount: false,
   });
 
   const handleClose = () => router.back();
